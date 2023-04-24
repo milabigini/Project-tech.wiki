@@ -1,7 +1,26 @@
 # Week 1
 
-Concept:
-Gebruiker wil of heeft een bepaalde stijl die hij verder wil gaan ontwikkelen. De gebruiker kan uit een lijst met hashtags kiezen, de hashtags zijn gekoppeld met winkel hashtags. Er zal een (tinder) swipe lijst komen die dezelfde hashtags hebben die de gebruiker gekozen hebt. Hieruit kan hij winkels liken of weg swipen.  
+## Bedachten Concepten:
+* Planten match
+* Dieren match
+* Clothing style match
+* Vintage (style met welke vintage winkel)
+* accessoires
+* Schilderij
+* museum
+
+## Gekozen concept:
+* Vintage (style met welke vintage winkel)
+
+## Jobstories:
+
+Als de gebruiker van …(app naam)  wil ik winkels zoeken die bij mijn style passen
+
+Als de gebruiker van …(app naam) wil ik makkelijk winkels kunnen vinden om snel er heen te kunnen gaan
+
+Als de gebruiker van …(app naam) wil ik mijn style verder kunnen ontwikkelen door in winkels te zoeken die mijn style hebben.
+
+Als de gebruiker van …(app naam) wil ik een bepaalde stijl uit proberen maar ik weet niet waar ik zal moeten zoeken.
 
 # Research week 2 read me
 Research week 2 read me
