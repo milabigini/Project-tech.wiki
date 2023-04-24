@@ -23,7 +23,9 @@ Als de gebruiker van …(app naam) wil ik mijn style verder kunnen ontwikkelen d
 Als de gebruiker van …(app naam) wil ik een bepaalde stijl uit proberen maar ik weet niet waar ik zal moeten zoeken.
 
 ## Wireflows
-![](https://xd.adobe.com/view/9e813672-92f9-4155-89a8-e998ffdc7408-cbd2/)
+[![](https://xd.adobe.com/view/9e813672-92f9-4155-89a8-e998ffdc7408-cbd2/)
+](https://xd.adobe.com/view/9e813672-92f9-4155-89a8-e998ffdc7408-cbd2/)
+
 # Research week 2 read me
 
 We hebben meerdere populaire read me documenten naast elkaar gezet en gekeken wat er ongeveer in zou moeten komen, zo krijgen we een beter beeld hoe een read me er normaal gesproken uitziet.
