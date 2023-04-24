@@ -1,3 +1,8 @@
+# Research week 1
+
+Concept:
+Gebruiker wil of heeft een bepaalde stijl die hij verder wil gaan ontwikkelen. De gebruiker zet fotos 
+
 # Research week 2 read me
 Research week 2 read me
 
