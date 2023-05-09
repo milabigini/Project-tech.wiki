@@ -22,6 +22,12 @@ Als de gebruiker van …(app naam) wil ik mijn style verder kunnen ontwikkelen d
 
 Als de gebruiker van …(app naam) wil ik een bepaalde stijl uit proberen maar ik weet niet waar ik zal moeten zoeken.
 
+## Vergelijkbare websites
+
+* Pinterest: Wanneer je een nieuw account aanmaken kun je verschillende topics kiezen waar jij interesse in heb. Daarna zal Pinterest je een pagina geven met verschillende post die vanuit jou gekozen topics komen. Dit word met hashtags aangegeven.
+* Bij instagram kun je een woord intypen wat als hashtag word gezien, daarna zal Instagram verschillende posts laten zien met hetzelfde hashtag.
+* Er zijn veel meer websites die hetzelfde werken als instagram zoals reddit of twitter.
+ 
 ## Wireflows
 [![](https://xd.adobe.com/view/9e813672-92f9-4155-89a8-e998ffdc7408-cbd2/)
 ](https://xd.adobe.com/view/9e813672-92f9-4155-89a8-e998ffdc7408-cbd2/)
@@ -47,3 +53,20 @@ Bevindingen:
 * Contributors = wie hebben het gemaakt? 
 * contributing = ..
 * License
+
+# research git
+
+Git word vooral gebruikt door programmeurs, git werkt op de command line van je lokale computer. Je kan bestanden wijzigen, bijhouden of aanmaken in een repository(repo).
+
+# git commit
+
+Een git commit is het opslaan van de wijzingen die je gemaakt heb. Gecommit betekend dat de data veilig veilig opgeslagen is in je database.
+
+Je zal een commit bericht in moeten voeren. Als je de optie -m selecteert zal er een bericht komen dat de commit gelukt is.
+
+# API
+
+API staat voor Application Programming Interface. API's zorgen voor interacties tussen het apparaat, applicaties en gegevens. Ze maken het mogelijk om een overdracht van systeem naar systeem te brengen. Een API kan inhoud naar de voorziening sturen en van de voorziening kan ontvangen.
+
+
+
