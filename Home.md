@@ -68,5 +68,10 @@ Je zal een commit bericht in moeten voeren. Als je de optie -m selecteert zal er
 
 API staat voor Application Programming Interface. API's zorgen voor interacties tussen het apparaat, applicaties en gegevens. Ze maken het mogelijk om een overdracht van systeem naar systeem te brengen. Een API kan inhoud naar de voorziening sturen en van de voorziening kan ontvangen.
 
+# Clean code Javascript die ik ga hanteren
 
+Er zijn bepaalde richtlijnen waardoor je code herbruikbaarder en zichtbaarder is. Op lange termijn schilt het je werk het is overzichtelijker
+1. Gebruik duidelijk variabelen namen.
+2. Gebruik de zelfde namen/ woordenschat
+3. 
 
