@@ -74,7 +74,9 @@ bron: https://hetinternetookuwzaak.be/praktische-tips/detail/aan-de-slag-met-pin
 
 ## Wireflows
 Algemene app
-![Uploading Schermafbeelding 2023-05-19 om 18.32.10.png…]()
+<img width="597" alt="Schermafbeelding 2023-05-19 om 18 32 10" src="https://github.com/milabigini/Project-tech/assets/92277795/0d3c65ff-d4b2-41cd-92c6-f11f34991baf">
+
+
 Mijn functie
 <img width="449" alt="Schermafbeelding 2023-05-19 om 18 31 34" src="https://github.com/milabigini/Project-tech/assets/92277795/6bbbb481-3586-487d-8abd-518b9d07508d">
 
