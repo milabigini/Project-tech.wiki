@@ -14,20 +14,37 @@
 
 ## Jobstories:
 
-Als de gebruiker van …(app naam)  wil ik winkels zoeken die bij mijn style passen
+Als de gebruiker van Stylsync  wil ik winkels zoeken die bij mijn style passen
 
-Als de gebruiker van …(app naam) wil ik makkelijk winkels kunnen vinden om snel er heen te kunnen gaan
+Als de gebruiker van Stylsync wil ik makkelijk winkels kunnen vinden om snel er heen te kunnen gaan
 
-Als de gebruiker van …(app naam) wil ik mijn style verder kunnen ontwikkelen door in winkels te zoeken die mijn style hebben.
+Als de gebruiker van Stylsync wil ik mijn style verder kunnen ontwikkelen door in winkels te zoeken die mijn style hebben.
 
-Als de gebruiker van …(app naam) wil ik een bepaalde stijl uit proberen maar ik weet niet waar ik zal moeten zoeken.
+Als de gebruiker van Stylsync wil ik een bepaalde stijl uit proberen maar ik weet niet waar ik zal moeten zoeken.
+
+uitgekozen jobstory:
+Als de gebruiker van Stylsync wil ik mijn style verder kunnen ontwikkelen door in winkels te zoeken die mijn style hebben.
+
+## Requirementlist:
+* Aanmelding / registratie
+* Profiel waar jij je stijl en voorkeuren in kan zetten
+* Swipe functie (tinder-idee)
+* Maps
+* Locaties button
+* Like button
+* Winkels die op jou hashtags zijn gebasseerd
+* Profielen met informatie/link
 
 ## Vergelijkbare websites
 
 * Pinterest: Wanneer je een nieuw account aanmaken kun je verschillende topics kiezen waar jij interesse in heb. Daarna zal Pinterest je een pagina geven met verschillende post die vanuit jou gekozen topics komen. Dit word met hashtags aangegeven.
+
 * Bij instagram kun je een woord intypen wat als hashtag word gezien, daarna zal Instagram verschillende posts laten zien met hetzelfde hashtag.
 * Er zijn veel meer websites die hetzelfde werken als instagram zoals reddit of twitter.
  
+![Pinterest_2](https://github.com/milabigini/Project-tech/assets/92277795/374340d8-2f39-4d18-98ae-fe61bb89d0d9)
+bron: https://hetinternetookuwzaak.be/praktische-tips/detail/aan-de-slag-met-pinterest
+
 ## Wireflows
 [![](https://xd.adobe.com/view/9e813672-92f9-4155-89a8-e998ffdc7408-cbd2/)
 ](https://xd.adobe.com/view/9e813672-92f9-4155-89a8-e998ffdc7408-cbd2/)
