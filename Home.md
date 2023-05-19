@@ -38,12 +38,17 @@ Als de gebruiker van Stylsync wil ik mijn style verder kunnen ontwikkelen door i
 ## Vergelijkbare websites
 
 * Pinterest: Wanneer je een nieuw account aanmaken kun je verschillende topics kiezen waar jij interesse in heb. Daarna zal Pinterest je een pagina geven met verschillende post die vanuit jou gekozen topics komen. Dit word met hashtags aangegeven.
-
-* Bij instagram kun je een woord intypen wat als hashtag word gezien, daarna zal Instagram verschillende posts laten zien met hetzelfde hashtag.
-* Er zijn veel meer websites die hetzelfde werken als instagram zoals reddit of twitter.
- 
 ![Pinterest_2](https://github.com/milabigini/Project-tech/assets/92277795/374340d8-2f39-4d18-98ae-fe61bb89d0d9)
 bron: https://hetinternetookuwzaak.be/praktische-tips/detail/aan-de-slag-met-pinterest
+
+* Bij instagram kun je een woord intypen wat als hashtag word gezien, daarna zal Instagram verschillende posts laten zien met hetzelfde hashtag.
+![c376e521-876d-4a07-978d-3f2b3d04a519](https://github.com/milabigini/Project-tech/assets/92277795/33da5ddb-de6a-4d5f-bebc-69cd930d68a6)
+![88c04833-c535-4344-99df-42b12e6fd990](https://github.com/milabigini/Project-tech/assets/92277795/d47d0dbf-503f-4585-bf40-17e0a9e7ae80)
+
+* Bij reddit kun je een woord intypen waar jij interesse in hebt er zal daaronder allemaal verschillende post komen die met dit woord te maken heeft.
+<img width="791" alt="Schermafbeelding 2023-05-19 om 11 12 49" src="https://github.com/milabigini/Project-tech/assets/92277795/9c31763c-d104-4099-981a-ac978ebc568b">
+
+
 
 ## Wireflows
 [![](https://xd.adobe.com/view/9e813672-92f9-4155-89a8-e998ffdc7408-cbd2/)
