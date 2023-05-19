@@ -25,6 +25,30 @@ Als de gebruiker van Stylsync wil ik een bepaalde stijl uit proberen maar ik wee
 uitgekozen jobstory:
 Als de gebruiker van Stylsync wil ik mijn style verder kunnen ontwikkelen door in winkels te zoeken die mijn style hebben.
 
+## Doelgroep:
+Mijn doelgroep zijn jongeren/ jong volwassenen die hun eigen stijl verder willen uitbreiden en moeite hebben om winkels te zoeken die hun style hebben. Jongeren en jong volwassene zitten in de bloei om hun zelf verder te gaan ontwikkelen en hun emoties te uiten met creativiteit en gevoel. Ik heb 3 jongeren gesproken die een eigen stijl hebben en niet zo goed weten waar ze moeten kijken.
+
+Persoon 1, 22 jaar, chic
+Waar haal jij meestal je kleding vandaan?: Dat ligt eraan vaak nog wel in winkels maar soms ook online
+Is het lastig om dan jouw soort kleding te vinden?: Mijn stijl valt mee ik vind het wel lastig om niet al te dure kleding te kunnen vinden van mijn stijl?
+Zou je persoonlijk gebruik maken van mijn functie?: Jazeker er zijn genoeg winkels waar ik nog niet ben geweest, ik weet alleen nooit zo goed waar ik heen moet dus dit zou top zijn.
+Kun je mij tips geven?: Wat ook fijn zou zijn is misschien een locatie optie zodat je het meer in je omgeving kan laten zoeken
+
+Persoon 1, 25 jaar, Kawaii
+Waar haal jij meestal je kleding vandaan?: Eigelijk bijna altijd online
+Is het lastig om dan jouw soort kleding te vinden?: Ja heel erg, ik heb best een specifieke stijl die je niet zomaar in winkels kan vinden.
+Zou je persoonlijk gebruik maken van mijn functie?: Ja zelf weet ik niet waar ik moet zoeken vooral in Nederland. Ik zou graag een keer mijn stijl kleding in de winkel tegenkomen en gewoon kunnen passen.
+
+Persoon 1, 22 jaar, Vintage
+Waar haal jij meestal je kleding vandaan?: Nou ja meestal dus bij vintage winkels, ik hou ervan om eigen outfits ervan te maken of kleding te vinden die momenteel niet meer zo snel in de winkel zouden liggen
+Is het lastig om dan jouw soort kleding te vinden?: Nee eigelijk niet
+Zou je persoonlijk gebruik maken van mijn functie?: Ik zou het nog wel gebruiken het is een snelle manier om nieuwe vintage winkels te vinden die je misschien nog niet kende. daar sta ik altijd voor open.
+Kun je mij tips geven?:Het zou leuk zijn als er veel verschillende stijlen bijzitten zodat als je nieuwsgierig bent naar andere stijlen weet je ook waar je moet zoeken.
+
+Interessant:
+* Prijsklasse bij winkels aangeven
+* Locatie
+
 ## Requirementlist:
 * Aanmelding / registratie
 * Profiel waar jij je stijl en voorkeuren in kan zetten
@@ -48,11 +72,11 @@ bron: https://hetinternetookuwzaak.be/praktische-tips/detail/aan-de-slag-met-pin
 * Bij reddit kun je een woord intypen waar jij interesse in hebt er zal daaronder allemaal verschillende post komen die met dit woord te maken heeft.
 <img width="791" alt="Schermafbeelding 2023-05-19 om 11 12 49" src="https://github.com/milabigini/Project-tech/assets/92277795/9c31763c-d104-4099-981a-ac978ebc568b">
 
-
-
 ## Wireflows
-[![](https://xd.adobe.com/view/9e813672-92f9-4155-89a8-e998ffdc7408-cbd2/)
-](https://xd.adobe.com/view/9e813672-92f9-4155-89a8-e998ffdc7408-cbd2/)
+Algemene app
+![Uploading Schermafbeelding 2023-05-19 om 18.32.10.png…]()
+Mijn functie
+<img width="449" alt="Schermafbeelding 2023-05-19 om 18 31 34" src="https://github.com/milabigini/Project-tech/assets/92277795/6bbbb481-3586-487d-8abd-518b9d07508d">
 
 # Research week 2 read me
 
@@ -83,12 +107,12 @@ Git word vooral gebruikt door programmeurs, git werkt op de command line van je 
 # git commit
 
 Een git commit is het opslaan van de wijzingen die je gemaakt heb. Gecommit betekend dat de data veilig veilig opgeslagen is in je database.
-
+Wanneer je een commit maakt maak je een pakket met wijzigingen aan die jij hebt gedaan sinds je laatste commit. Dit kan zijn dat je iets toegevoegd, gewijzigd of verwijdert hebt.
 Je zal een commit bericht in moeten voeren. Als je de optie -m selecteert zal er een bericht komen dat de commit gelukt is.
 
 # API
 
-API staat voor Application Programming Interface. API's zorgen voor interacties tussen het apparaat, applicaties en gegevens. Ze maken het mogelijk om een overdracht van systeem naar systeem te brengen. Een API kan inhoud naar de voorziening sturen en van de voorziening kan ontvangen.
+API staat voor Application Programming Interface. API's zorgen voor interacties tussen het apparaat, applicaties en gegevens. Ze maken het mogelijk om een overdracht van systeem naar systeem te brengen. Een API kan inhoud naar de voorziening sturen en van de voorziening kan ontvangen. Iemand die noemde het ook wel een "stekkerdoos" je kunt een deel van andere apps/websites halen en in jouw app zetten. Ik heb als Api fetch gebruikt en een weer Api
 
 # Clean code Javascript die ik ga hanteren
 
