@@ -7,10 +7,14 @@
 * Schilderij
 * museum
 
+***
+
 ## Gekozen concept:
 * Vintage (style met welke vintage winkel)
 
 Gebruiker wil of heeft een bepaalde stijl die hij verder wil gaan ontwikkelen. De gebruiker kan uit een lijst met hashtags kiezen, de hashtags zijn gekoppeld met winkel hashtags. Er zal een (tinder) swipe lijst komen die dezelfde hashtags hebben die de gebruiker gekozen hebt. Hieruit kan hij winkels liken of weg swipen. Uiteindelijk heb je een favorieten lijst waar al je gelikte winkels in staan.
+
+***
 
 ## Jobstories:
 
@@ -24,6 +28,8 @@ Als de gebruiker van Stylsync wil ik een bepaalde stijl uit proberen maar ik wee
 
 uitgekozen jobstory:
 Als de gebruiker van Stylsync wil ik mijn style verder kunnen ontwikkelen door in winkels te zoeken die mijn style hebben.
+
+***
 
 ## Doelgroep:
 Mijn doelgroep zijn jongeren/ jong volwassenen die hun eigen stijl verder willen uitbreiden en moeite hebben om winkels te zoeken die hun style hebben. Jongeren en jong volwassene zitten in de bloei om hun zelf verder te gaan ontwikkelen en hun emoties te uiten met creativiteit en gevoel. Ik heb 3 jongeren gesproken die een eigen stijl hebben en niet zo goed weten waar ze moeten kijken.
@@ -49,6 +55,8 @@ Interessant:
 * Prijsklasse bij winkels aangeven
 * Locatie
 
+***
+
 ## Requirementlist:
 * Aanmelding / registratie
 * Profiel waar jij je stijl en voorkeuren in kan zetten
@@ -58,6 +66,8 @@ Interessant:
 * Like button
 * Winkels die op jou hashtags zijn gebasseerd
 * Profielen met informatie/link
+
+***
 
 ## Vergelijkbare websites
 
@@ -71,6 +81,8 @@ bron: https://hetinternetookuwzaak.be/praktische-tips/detail/aan-de-slag-met-pin
 
 * Bij reddit kun je een woord intypen waar jij interesse in hebt er zal daaronder allemaal verschillende post komen die met dit woord te maken heeft. Dit onderdeel lijkt op instagram. In reddit wordt vooral veel met tekst gewerkt, ik wil meer afbeeldingen in mijn concept gebruiken zowel visueel als tekst.
 <img width="791" alt="Schermafbeelding 2023-05-19 om 11 12 49" src="https://github.com/milabigini/Project-tech/assets/92277795/9c31763c-d104-4099-981a-ac978ebc568b">
+
+***
 
 ## Wireflows
 Algemene app:
