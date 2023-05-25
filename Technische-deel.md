@@ -83,3 +83,8 @@ Als database gebruik ik mongoDB.
 Voor mijn database gebruik ik in mijn app.js een schema hierin staan verschillende categorieën die in mijn database staan beschreven. Ik heb een map in mijn database met verschillende submappen, elk submap heeft een eigen winkel met eigen informatie. De informatie is geconnect met de checkboxen en de winkel die erbij hoort.
 <img width="745" alt="Schermafbeelding 2023-05-25 om 13 06 51" src="https://github.com/milabigini/Project-tech/assets/92277795/8ae04a04-bd83-40e6-a535-c99979127845">
 
+***
+
+## Linter
+
+Eslint is een code analyse tool om problemen te identificeren in javascript code. Eslint is gemaakt door Nicholas Zakas in 2013. ESLint kunnen regels identificeren en laden en het is makkelijk aanpasbaar. ESLint behandelt zowel codekwaliteit als codeerstijlproblemen. Je kon aangeven hoe jij nette code schrijft en met welke onderdelen je werkt. Via je terminal kun je "npx eslint .." intypen en dan zal je de errors in je codes zien, vanuit hier kun je nette code schrijven.
