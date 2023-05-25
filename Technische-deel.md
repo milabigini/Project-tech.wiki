@@ -21,6 +21,28 @@ Bevindingen:
 * License
 
 ***
+## Clean code Javascript die ik ga hanteren
+
+Er zijn bepaalde richtlijnen waardoor je code herbruikbaarder en zichtbaarder is. Op lange termijn schilt het je werk het is overzichtelijker
+1. Gebruik duidelijk variabelen namen.
+2. Gebruik de zelfde namen/ woordenschat
+3. Geen onnodige context toevoegen
+Schrijf je code niet te lang en onnodige tekst
+￼
+<img width="258" alt="Schermafbeelding 2023-05-24 om 21 55 03" src="https://github.com/milabigini/Project-tech/assets/92277795/b4d6c516-b282-4cdb-8c0b-d1c34683f853">
+
+
+4. Een functie zal een ding moeten doen
+Het is fijner als de functie maar een ding doet zodat het makkelijker te testen is. Je code ziet er schoner uit.
+￼
+<img width="362" alt="Schermafbeelding 2023-05-24 om 21 55 20" src="https://github.com/milabigini/Project-tech/assets/92277795/67536cd2-0e15-4a2c-8d74-2b9cbe764c95">
+
+5. Functie namen moeten duidelijk zijn.
+Als je de functie naam leest zou je al moeten begrijpen waar daar dan gebeurd
+￼
+<img width="251" alt="Schermafbeelding 2023-05-24 om 21 55 33" src="https://github.com/milabigini/Project-tech/assets/92277795/a2505678-48e0-46b1-8757-266c53bce663">
+
+***
 
 ## Research git
 
@@ -43,23 +65,11 @@ API staat voor Application Programming Interface. API's zorgen voor interacties 
 
 ***
 
-## Clean code Javascript die ik ga hanteren
+## Templating
 
-Er zijn bepaalde richtlijnen waardoor je code herbruikbaarder en zichtbaarder is. Op lange termijn schilt het je werk het is overzichtelijker
-1. Gebruik duidelijk variabelen namen.
-2. Gebruik de zelfde namen/ woordenschat
-3. Geen onnodige context toevoegen
-Schrijf je code niet te lang en onnodige tekst
-￼
-<img width="258" alt="Schermafbeelding 2023-05-24 om 21 55 03" src="https://github.com/milabigini/Project-tech/assets/92277795/b4d6c516-b282-4cdb-8c0b-d1c34683f853">
+Ik heb onderzoek gedaan naar handlebars, datatables en IHP. Ik heb vergelijking gedaan van deze 3. In het algemeen stond IHP erg hoog maar omdat handlebars een templating engine was die de leraar voorstelde heb ik ervoor gekozen om die te gebruiken. Veel uit de klas kozen die ook, er werd gezegd dat handlebars makkelijk te gebruiken was. Ik vond het persoonlijk verstandig om een engine te gebruiken die andere om mij heen ook gebruiken zodat ik ook mensen om mij heen kan vragen voor hulp.
+<img width="1218" alt="Schermafbeelding 2023-05-25 om 11 20 35" src="https://github.com/milabigini/Project-tech/assets/92277795/6a86170a-42bd-4881-abe7-b3a212115eb5">
 
+ahmed g. had een kort stukje geschreven over handlebars: almost standard template library, handlebars made it easier for me build vanillaJS app the right way, It was easy to convert most of my components from the standard html/js+jquery templates into handlebars with mustache templates.
 
-4. Een functie zal een ding moeten doen
-Het is fijner als de functie maar een ding doet zodat het makkelijker te testen is. Je code ziet er schoner uit.
-￼
-<img width="362" alt="Schermafbeelding 2023-05-24 om 21 55 20" src="https://github.com/milabigini/Project-tech/assets/92277795/67536cd2-0e15-4a2c-8d74-2b9cbe764c95">
-
-5. Functie namen moeten duidelijk zijn.
-Als je de functie naam leest zou je al moeten begrijpen waar daar dan gebeurd
-￼
-<img width="251" alt="Schermafbeelding 2023-05-24 om 21 55 33" src="https://github.com/milabigini/Project-tech/assets/92277795/a2505678-48e0-46b1-8757-266c53bce663">
+Doordat ik meerdere mensen zo over handlebars hoorde praten was mijn keuze duidelijk.
