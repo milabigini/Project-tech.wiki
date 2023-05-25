@@ -51,7 +51,9 @@ Is het lastig om dan jouw soort kleding te vinden?: Nee eigelijk niet
 Zou je persoonlijk gebruik maken van mijn functie?: Ik zou het nog wel gebruiken het is een snelle manier om nieuwe vintage winkels te vinden die je misschien nog niet kende. daar sta ik altijd voor open.
 Kun je mij tips geven?:Het zou leuk zijn als er veel verschillende stijlen bijzitten zodat als je nieuwsgierig bent naar andere stijlen weet je ook waar je moet zoeken.
 
-Interessant:
+Hun wensen:
+* makkelijke manier om nieuwe winkels te ontdekken
+* gebaseerd op style
 * Prijsklasse bij winkels aangeven
 * Locatie
 
