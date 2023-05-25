@@ -73,3 +73,13 @@ Ik heb onderzoek gedaan naar handlebars, datatables en IHP. Ik heb vergelijking 
 ahmed g. had een kort stukje geschreven over handlebars: almost standard template library, handlebars made it easier for me build vanillaJS app the right way, It was easy to convert most of my components from the standard html/js+jquery templates into handlebars with mustache templates.
 
 Doordat ik meerdere mensen zo over handlebars hoorde praten was mijn keuze duidelijk.
+
+
+***
+
+## Database
+
+Als database gebruik ik mongoDB.
+Voor mijn database gebruik ik in mijn app.js een schema hierin staan verschillende categorieën die in mijn database staan beschreven. Ik heb een map in mijn database met verschillende submappen, elk submap heeft een eigen winkel met eigen informatie. De informatie is geconnect met de checkboxen en de winkel die erbij hoort.
+<img width="745" alt="Schermafbeelding 2023-05-25 om 13 06 51" src="https://github.com/milabigini/Project-tech/assets/92277795/8ae04a04-bd83-40e6-a535-c99979127845">
+
