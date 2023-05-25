@@ -17,7 +17,7 @@ Bevindingen:
 * In het document zie je ook stukken codes voorkomen die naar een bepaald onderdeel verwijzen/ uitleg hoe bepaalde codes te gebruiken zijn.
 * Er wordt uitgelegd hoe je de app kan gaan gebruiken en instaleren.
 * Contributors = wie hebben het gemaakt? 
-* contributing = ..
+* contributing
 * License
 
 ***
@@ -38,7 +38,8 @@ Je zal een commit bericht in moeten voeren. Als je de optie -m selecteert zal er
 
 ## API
 
-API staat voor Application Programming Interface. API's zorgen voor interacties tussen het apparaat, applicaties en gegevens. Ze maken het mogelijk om een overdracht van systeem naar systeem te brengen. Een API kan inhoud naar de voorziening sturen en van de voorziening kan ontvangen. Iemand die noemde het ook wel een "stekkerdoos" je kunt een deel van andere apps/websites halen en in jouw app zetten. Ik heb als Api fetch gebruikt en een weer Api
+API staat voor Application Programming Interface. API's zorgen voor interacties tussen het apparaat, applicaties en gegevens. Ze maken het mogelijk om een overdracht van systeem naar systeem te brengen. Een API kan inhoud naar de voorziening sturen en van de voorziening kan ontvangen. Iemand die noemde het ook wel een "stekkerdoos" je kunt een deel van andere apps/websites halen en in jouw app zetten. Ik heb als Api fetch gebruikt en een weer Api. Ik heb dit onderdeel erin gezet zodat de gebruiker kan zien wat voor weer het is als ze op stap willen gaan. Hieronder kun je zien hoe ik mijn onderdeel in mijn code heb gezet.
+<img width="842" alt="Schermafbeelding 2023-05-25 om 11 04 46" src="https://github.com/milabigini/Project-tech/assets/92277795/d640c7af-86f9-4f19-8d84-37934c052538">
 
 ***
 
