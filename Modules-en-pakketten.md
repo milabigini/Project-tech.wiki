@@ -1,7 +1,26 @@
 ## API
 
-API staat voor Application Programming Interface. API's zorgen voor interacties tussen het apparaat, applicaties en gegevens. Ze maken het mogelijk om een overdracht van systeem naar systeem te brengen. Een API kan inhoud naar de voorziening sturen en van de voorziening kan ontvangen. Iemand die noemde het ook wel een "stekkerdoos" je kunt een deel van andere apps/websites halen en in jouw app zetten. Ik heb als Api fetch gebruikt en een weer Api. Ik heb dit onderdeel erin gezet zodat de gebruiker kan zien wat voor weer het is als ze op stap willen gaan. Hieronder kun je zien hoe ik mijn onderdeel in mijn code heb gezet.
+API staat voor Application Programming Interface. API's zorgen voor interacties tussen het apparaat, applicaties en gegevens. Ze maken het mogelijk om een overdracht van systeem naar systeem te brengen. Een API kan inhoud naar de voorziening sturen en van de voorziening kan ontvangen. Iemand noemde het ook wel een "stekkerdoos" omdat je een deel van andere apps/websites kunt halen en in jouw app kunt integreren.
+
+Voor mijn matching applicatie heb ik onderzocht welke verschillende soorten API's beschikbaar waren, afhankelijk van de functionaliteiten die ik wilde implementeren. Hier zijn enkele voorbeelden van de API's die ik heb overwogen:
+
+Social Media API's: Met deze API's had ik de mogelijkheid om verbinding te maken met sociale mediaplatforms zoals Facebook, Twitter, LinkedIn, enz. Dit zou me in staat stellen om gebruikersauthenticatie te implementeren, gebruikersprofielen op te halen en het delen van content tussen mijn applicatie en de sociale media platforms mogelijk te maken.
+
+Geolocatie API's: dit is handig om de locatiegegevens van gebruikers te verzamelen. Dit was handig om potentiële matches(winkels) in de buurt van een gebruiker weer te geven.
+
+Messaging API's: Om realtime communicatie tussen gebruikers mogelijk te maken zoals Firebase Cloud Messaging of Pusher. Hiermee kan je pushmeldingen verzenden, chatfunctionaliteit toevoegen en gebruikers op de hoogte stellen van nieuwe berichten.
+
+Machine Learning API's: Voor het implementeren van mijn matching-algoritmen kan je machine learning API's gebruikt, zoals TensorFlow of scikit-learn. Deze API's bieden tools en functionaliteiten voor het trainen en implementeren van machine learning-modellen.
+
+Hoewel ik niet alle genoemde API's daadwerkelijk in mijn matching applicatie heb geïmplementeerd, heb ik deze API's onderzocht om te begrijpen welke mogelijkheden ze bieden en hoe ze kunnen bijdragen aan de functionaliteit en gebruikerservaring van mijn applicatie. Met behulp van de API die ik uiteindelijk heb gekozen, kon ik de gewenste functionaliteiten toevoegen en een betere gebruikerservaring bieden in mijn matching applicatie. Ik heb gekozen om fetch te gebruiken en een weither api
+
+Voor mijn matching applicatie wilde ik gebruikers de mogelijkheid geven om het actuele weer te bekijken voordat ze op stap gingen. Om deze functionaliteit te implementeren, heb ik gebruikgemaakt van een weer-API in combinatie met de Fetch API.
+
+Om het weer op te halen en weer te geven in mijn matching applicatie, heb ik de Fetch API gebruikt. Met behulp van de Fetch API kon ik een HTTP-verzoek sturen naar het weer-API-eindpunt en de ontvangen respons verwerken. Ik heb de Fetch API gebruikt om een GET-verzoek naar de weer-API te sturen, waarbij ik de vereiste parameters heb meegegeven. Vervolgens kon ik de ontvangen JSON-respons verwerken en de relevante weerinformatie extraheren.
+
+
 <img width="842" alt="Schermafbeelding 2023-05-25 om 11 04 46" src="https://github.com/milabigini/Project-tech/assets/92277795/d640c7af-86f9-4f19-8d84-37934c052538">
+<img width="112" alt="Schermafbeelding 2023-06-26 om 15 15 19" src="https://github.com/milabigini/Project-tech/assets/92277795/4e6603fa-4a1f-4e59-82f8-b32e6e3080ea">
 
 ***
 
