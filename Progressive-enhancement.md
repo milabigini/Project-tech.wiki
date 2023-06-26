@@ -1,12 +1,12 @@
 Ik heb verschillende sites opgezocht om te zien of ik inspiratie krijg voor mijn eigen onderdeel, hieronder zal ik alleen onderdelen opnoemen die voor mij van belang zijn:
 
 ### Wat is Progressive enhancement:
-Een basisfunctionaliteit van een webpagina wordt gebouwd om te werken zonder afhankelijk te zijn van geavanceerde technologieën, zoals JavaScript. Hierdoor kan de inhoud en functionaliteit van de website worden ervaren door meer gebruikers, inclusief degenen die mogelijk JavaScript hebben uitgeschakeld of gebruikmaken van oudere browsers.
+Progressive enhancement is een manier om websites te bouwen die ervoor zorgt dat ze werken, zelfs als geavanceerde technologieën zoals JavaScript niet beschikbaar zijn. Het betekent dat de basisfuncties van de website nog steeds werken, zelfs als mensen JavaScript hebben uitgeschakeld of oudere browsers gebruiken.
 
 ***
 
 ### Reddit:
-Reddit heeft veel onderdelen van hun website zo gemaakt dat het zonder javascript nog steeds gebruikt kan worden.
+Bijvoorbeeld, op Reddit kun je nog steeds berichten bekijken zonder JavaScript, maar je kunt geen berichten plaatsen omdat de knoppen uitgeschakeld zijn. Ook is het filteren op Reddit beperkt zonder JavaScript. Je kunt niet interactief filteren, wat betekent dat je niet persoonlijk kunt kiezen wat je wilt filteren.
 
 1. Als gebruiker kan je geen berichten meer posten, de buttons worden disabled.
 <img width="195" alt="Schermafbeelding 2023-06-01 om 16 14 50" src="https://github.com/milabigini/Project-tech/assets/92277795/cba1bf79-2ca5-4621-80b2-9298509500e1">
@@ -19,6 +19,7 @@ Reddit heeft veel onderdelen van hun website zo gemaakt dat het zonder javascrip
 
 2.Knoppen: Het is mogelijk om op knoppen te klikken maar de functionaliteiten zijn er niet aan gekoppeld.
 
+Kortom, progressive enhancement zorgt ervoor dat websites werken, zelfs als geavanceerde technologieën ontbreken. Het helpt om een goede gebruikerservaring te bieden aan alle gebruikers, ongeacht hun technologische mogelijkheden of browserversies.
 
 ***
 
