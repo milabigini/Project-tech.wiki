@@ -47,3 +47,9 @@ Voor mijn database gebruik ik in mijn app.js een schema hierin staan verschillen
 ## Linter
 
 Eslint is een code analyse tool om problemen te identificeren in javascript code. Eslint is gemaakt door Nicholas Zakas in 2013. ESLint kunnen regels identificeren en laden en het is makkelijk aanpasbaar. ESLint behandelt zowel codekwaliteit als codeerstijlproblemen. Je kon aangeven hoe jij nette code schrijft en met welke onderdelen je werkt. Via je terminal kun je "npx eslint .." intypen en dan zal je de errors in je codes zien, vanuit hier kun je nette code schrijven.
+
+Het fijne aan ESLint is dat je het kan aanpassen aan je eigen voorkeuren. Ik kan mijn eigen regels en regelsets definiëren, zodat ik kan bepalen welke codekwaliteits- en codeerstijlproblemen relevant zijn voor mijn project. Dit maakt ESLint zeer flexibel en geschikt voor verschillende ontwikkelingsstijlen en teamvoorkeuren.
+
+Door ESLint te gebruiken, kan je consistente codekwaliteit handhaven en bugs voorkomen. Het detecteert potentiële problemen zoals ongebruikte variabelen, ontbrekende semicolons, inconsistent gebruik van witruimte en verkeerd gebruik van variabelen. Hierdoor kan ik deze problemen vroegtijdig identificeren en corrigeren voordat ze tot moeilijk bugs leiden.
+
+ESLint is een waardevolle tool voor mij. Het helpt me om mijn code netjes en foutvrij te houden, waardoor ik efficiënter kan werken en betere code kan produceren.
