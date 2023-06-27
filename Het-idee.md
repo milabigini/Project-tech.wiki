@@ -26,7 +26,7 @@ Als de gebruiker van Stylsync wil ik mijn style verder kunnen ontwikkelen door i
 
 Als de gebruiker van Stylsync wil ik een bepaalde stijl uit proberen maar ik weet niet waar ik zal moeten zoeken.
 
-uitgekozen jobstory:
+## uitgekozen jobstory
 Als de gebruiker van Stylsync wil ik mijn style verder kunnen ontwikkelen door in winkels te zoeken die mijn style hebben.
 
 ***
