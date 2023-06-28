@@ -6,7 +6,7 @@ ES6 voegde bijvoorbeeld nieuwe manieren toe om variabelen te declareren, functie
 
 Het is belangrijk om ES5 en ES6 te begrijpen, omdat ze je helpen om betere JavaScript-code te schrijven. ES6 maakt het gemakkelijker om leesbare en onderhoudbare code te schrijven, terwijl ES5 belangrijk is omdat veel bestaande code nog steeds op die versie gebaseerd is.
 
-# Variabelen declareren
+## Variabelen declareren
 ES5:
 `var name = 'John';`
 `var age = 30;`
@@ -17,7 +17,7 @@ ES6:
 
 In ES6 introduceren de let en const sleutelwoorden. let wordt gebruikt voor variabelen waarvan de waarde kan veranderen, terwijl const wordt gebruikt voor variabelen waarvan de waarde niet kan veranderen.
 
-# Functies schrijven
+## Functies schrijven
 ES5:
 `function add(a, b) {`
   `return a + b;`
@@ -28,7 +28,7 @@ ES6:
 
 In ES6 wordt => gebruikt om functies op een kortere en meer expressieve manier te schrijven.
 
-# Objecten maken
+## Objecten maken
 ES5:
 `var person = {`
   `name: 'John',`
