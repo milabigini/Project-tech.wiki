@@ -48,10 +48,3 @@ ES6:
 `};`
 
 In ES6 kan de functie in een object worden geschreven zonder het function-sleutelwoord.
-
-# Arrays manipuleren
-ES5:
-`var numbers = [1, 2, 3, 4, 5];`
-`var doubledNumbers = numbers.map(function(num) {`
-  `return num * 2;`
-`});`
