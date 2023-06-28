@@ -48,3 +48,50 @@ ES6:
 `};`
 
 In ES6 kan de functie in een object worden geschreven zonder het function-sleutelwoord.
+
+# Mijn code
+
+## Arrow Functions
+ES5:
+`fetch("https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid=bd5e378503939ddaee76f12ad7a97608")`
+  `.then(function(res) {`
+    `return res.json();`
+  `})`
+  `.then(function(json) {`
+  `});`
+
+ES6:
+`fetch("https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid=bd5e378503939ddaee76f12ad7a97608")`
+  `.then((res) => res.json())`
+  `.then((json) => {`
+  `});`
+
+## Constanten met const
+ES5:
+`var weatherIconDiv = document.getElementById("weatherIcon");`
+`var weatherElement = document.getElementById("weather");`
+
+ES6:
+`const weatherIconDiv = document.getElementById("weatherIcon");`
+`const weatherElement = document.getElementById("weather");`
+
+## Object Destructuring
+ES5:
+`weatherElement.innerText = json.weather[0].main;`
+
+ES6:
+`const { main } = json.weather[0];`
+`weatherElement.innerText = main;`
+
+## Array Spread Operator
+ES5:
+`const filteredImages = images.filter(function(image) {`
+  `return getSelectedHashtags().some(function(hashtag) {`
+    `return image.hashtags.includes(hashtag);`
+  `});`
+`});`
+
+ES6:
+`const filteredImages = images.filter((image) => {`
+  `return getSelectedHashtags().some((hashtag) => image.hashtags.includes(hashtag));`
+`});`
