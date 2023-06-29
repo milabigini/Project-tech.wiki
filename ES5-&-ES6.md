@@ -95,3 +95,8 @@ ES6:
 `const filteredImages = images.filter((image) => {`
   `return getSelectedHashtags().some((hashtag) => image.hashtags.includes(hashtag));`
 `});`
+
+## Sources
+* GeeksforGeeks. (2020). Difference between ES5 and ES6. GeeksforGeeks. https://www.geeksforgeeks.org/difference-between-es5-and-es6/
+* Negi, M. S. (2019, 28 januari). ES5 vs ES6 ( With example code ) - recraftrelic - Medium. Medium. https://medium.com/recraftrelic/es5-vs-es6-with-example-code-9901fa0136fc
+* ES5 vs ES6 - javatpoint. (z.d.). www.javatpoint.com. https://www.javatpoint.com/es5-vs-es6
