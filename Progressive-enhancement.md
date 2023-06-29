@@ -55,3 +55,8 @@ Ik heb mijn javascript uitgezet en heb ik heb gekeken welke onderdelen van mijn 
 ## versie zonder javascript
 
 <img width="377" alt="Schermafbeelding 2023-06-01 om 16 48 17" src="https://github.com/milabigini/Project-tech/assets/92277795/01f9287d-bbf2-4bfe-92db-1836441565fd">
+
+### Sources
+* Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2023, 8 juni). https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+* Progressive Enhancement: What It Is, And How To Use It? — Smashing Magazine. (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+* Wikipedia contributors. (2023a). Progressive enhancement. Wikipedia. https://en.wikipedia.org/wiki/Progressive_enhancement
