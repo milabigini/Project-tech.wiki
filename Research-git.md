@@ -15,3 +15,7 @@ Pull Requests: Een pull request is een functie in GitHub waarmee ontwikkelaars w
 Collaboration: GitHub biedt verschillende functies om samenwerking tussen ontwikkelaars te vergemakkelijken. Je kunt teamleden uitnodigen om bij te dragen aan je projecten, en GitHub biedt tools voor het beheren van toegangsrechten en het oplossen van merge-conflicten. Daarnaast kunnen ontwikkelaars opmerkingen achterlaten op specifieke regels code, waardoor discussies en iteraties over codeverbeteringen mogelijk worden.
 
 GitHub is een essentiële tool geworden in de ontwikkelingsgemeenschap vanwege zijn gebruiksvriendelijkheid, krachtige functies en uitgebreide ondersteuning voor samenwerking. Het stelt ontwikkelaars in staat om code te delen, samen te werken aan projecten en de ontwikkelingsworkflow te stroomlijnen.
+
+### Sources
+* Hello World - GitHub Docs. (z.d.). GitHub Docs. https://docs.github.com/en/get-started/quickstart/hello-world
+* https://blog.hubspot.com/website/what-is-github-used-for#:~:text=It%20makes%20it%20easy%20for,collaborate%2C%20and%20pitch%20their%20work.
