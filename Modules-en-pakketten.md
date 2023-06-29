@@ -22,6 +22,9 @@ Om het weer op te halen en weer te geven in mijn matching applicatie, heb ik de 
 <img width="842" alt="Schermafbeelding 2023-05-25 om 11 04 46" src="https://github.com/milabigini/Project-tech/assets/92277795/d640c7af-86f9-4f19-8d84-37934c052538">
 <img width="112" alt="Schermafbeelding 2023-06-26 om 15 15 19" src="https://github.com/milabigini/Project-tech/assets/92277795/4e6603fa-4a1f-4e59-82f8-b32e6e3080ea">
 
+### Sources
+* Wikipedia-bijdragers. (2023). Application programming interface. Wikipedia. https://nl.wikipedia.org/wiki/Application_programming_interface
+* Frits. (2022). Wat is een API? DLogic Webdesign in Breda. https://dlogic.nl/wat-is-een-api/
 ***
 
 ## Templating
@@ -33,6 +36,11 @@ ahmed g. had een kort stukje geschreven over handlebars: almost standard templat
 
 Doordat ik meerdere mensen zo over handlebars hoorde praten was mijn keuze duidelijk.
 
+### Sources
+* Handlebars. (z.d.). https://handlebarsjs.com/
+* Learn Handlebars: Templating With Handlebars Cheatsheet | Codecademy. (z.d.). Codecademy. https://www.codecademy.com/learn/learn-handlebars/modules/templating-with-handlebars/cheatsheet
+* Tate, D. (2018, 13 maart). JavaScript Templating: What is Templating? - Darlene Tate - Medium. Medium. https://medium.com/@BuildMySite1/javascript-templating-what-is-templating-7ff49d97db6b
+* DataTables example - Custom form layout / templates (tags). (z.d.). https://editor.datatables.net/examples/simple/template.html
 
 ***
 
@@ -41,6 +49,10 @@ Doordat ik meerdere mensen zo over handlebars hoorde praten was mijn keuze duide
 Als database gebruik ik mongoDB.
 Voor mijn database gebruik ik in mijn app.js een schema hierin staan verschillende categorieën die in mijn database staan beschreven. Ik heb een map in mijn database met verschillende submappen, elk submap heeft een eigen winkel met eigen informatie. De informatie is geconnect met de checkboxen en de winkel die erbij hoort.
 <img width="745" alt="Schermafbeelding 2023-05-25 om 13 06 51" src="https://github.com/milabigini/Project-tech/assets/92277795/8ae04a04-bd83-40e6-a535-c99979127845">
+
+### Sources
+* Wikipedia contributors. (2023). MongoDB. Wikipedia. https://en.wikipedia.org/wiki/MongoDB
+* Gillis, A. S., & Botelho, B. (2023). MongoDB. Data Management. https://www.techtarget.com/searchdatamanagement/definition/MongoDB
 
 ***
 
@@ -53,3 +65,6 @@ Het fijne aan ESLint is dat je het kan aanpassen aan je eigen voorkeuren. Ik kan
 Door ESLint te gebruiken, kan je consistente codekwaliteit handhaven en bugs voorkomen. Het detecteert potentiële problemen zoals ongebruikte variabelen, ontbrekende semicolons, inconsistent gebruik van witruimte en verkeerd gebruik van variabelen. Hierdoor kan ik deze problemen vroegtijdig identificeren en corrigeren voordat ze tot moeilijk bugs leiden.
 
 ESLint is een waardevolle tool voor mij. Het helpt me om mijn code netjes en foutvrij te houden, waardoor ik efficiënter kan werken en betere code kan produceren.
+
+### Sources
+* Find and fix problems in your JavaScript code - ESLint - Pluggable JavaScript Linter. (2023, 16 juni). https://eslint.org/
